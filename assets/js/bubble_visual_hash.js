@@ -66,16 +66,12 @@ createBubbleInfo = function (hashGroup, n, w, h) {
     var radius = function (v) { var min = 10; var max = wh / 2; return min + ((v / 16) * (max - min)); };
     var color = function (i) {
         var c = [
-            "#1f77b4", "#aec7e8",  // blue
-            "#ff7f0e", "#ffbb78",  // orange
-            "#2ca02c", "#98df8a",  // green
-            "#d62728", "#ff9896",  // red
-            "#9467bd", "#c5b0d5",  // purple
-            "#8c564b", "#c49c94",  // brown
-            // "#e377c2", "#f7b6d2",  // pink
-            // "#7f7f7f", "#c7c7c7",  // gray
-            "#bcbd22", "#dbdb8d",  // yellow
-            "#17becf", "#9edae5",  // cyan
+            "#f06292", "#f8bbd0",  // pink
+            "#ba68c8", "#e1bee7",  // lilac
+            "#ff8a80", "#ffccbc",  // coral / peach
+            "#9575cd", "#d1c4e9",  // lavender
+            "#ec407a", "#fce4ec",  // rose
+            "#f48fb1", "#ffe0b2",  // blush / cream
         ];
         return c[i % c.length];
     };

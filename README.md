@@ -3,7 +3,7 @@
 Personal academic homepage of Lihong Wen (温丽红), Ph.D. candidate at the Muroran Institute of Technology.
 
 Built with the [academic-homepage](https://github.com/luost26/academic-homepage) Jekyll template by Shitong Luo.
-The favicon is the brain emoji from [Twemoji](https://github.com/twitter/twemoji) (CC-BY 4.0).
+The capybara favicon (`assets/images/favicon.svg`) was drawn for this site.
 
 ## Updating content
 
