@@ -1,0 +1,77 @@
+primary_name: "Lihong Wen"
+secondary_name: "温丽红"
+navbar_name: "Lihong Wen"
+
+positions:
+- name: Ph.D. Candidate in Engineering
+- name: Muroran Institute of Technology, Japan
+
+
+email: "wenlihong990226@gmail.com"
+# cv_link: /assets/files/cv.pdf
+# gscholar: your_google_scholar_id
+# github: your_github_id
+# orcid: 0000-0000-0000-0000
+
+short_bio_text_justify: false
+short_bio: >-
+  <p>
+    I am a Ph.D. candidate in the Advanced Information and Electronic Engineering Course at the
+    <a href="https://muroran-it.ac.jp/" target="_blank">Muroran Institute of Technology</a>
+    (<a href="https://u.muroran-it.ac.jp/enes/people.html" target="_blank">ENeS Lab</a>), supervised by
+    <a href="https://u.muroran-it.ac.jp/enes/~ota/index.html" target="_blank">Prof. Kaoru Ota</a> and
+    <a href="https://u.muroran-it.ac.jp/enes/~mxdong/index.html" target="_blank">Prof. Mianxiong Dong</a>,
+    with support from JST SPRING. I obtained my M.Eng. degree from
+    <a href="https://www.ujs.edu.cn/" target="_blank">Jiangsu University</a> in 2024 and my B.Eng. degree from
+    <a href="https://www.suda.edu.cn/" target="_blank">Soochow University</a> in 2021.
+  </p>
+  <p>
+    My research focuses on reliable longitudinal clinical AI, especially generative digital twins for
+    clinical trials. I work on protocol-aware trajectory forecasting for clinical trial patients,
+    calibrating record-level coherence in multimodal synthetic electronic health records (EHRs), and
+    generating auditable clinical trial digital twins that combine neural patient simulation with
+    executable protocol rules.
+  </p>
+  <p>
+    <strong>I expect to complete my Ph.D. in October 2027 and am looking for postdoctoral positions.</strong>
+  </p>
+
+portrait_url: /assets/images/photos/portrait.jpg
+
+education:
+- name: Muroran Institute of Technology
+  position: Ph.D. in Engineering (Advanced Information and Electronic Engineering)
+  date: 2024 - present
+- name: Jiangsu University
+  position: M.Eng. in Control Science and Engineering
+  date: 2021 - 2024
+- name: Soochow University
+  position: B.Eng. in Electrical Engineering and Automation
+  date: 2017 - 2021
+
+awards:
+- name: JST SPRING Fellowship, Muroran Institute of Technology
+  date: 
+- name: First-class Academic Scholarship for Master's Students, Jiangsu University
+  date: 
+- name: National Third Prize, China Post-Graduate Mathematical Contest in Modeling (Huawei Cup)
+  date: 
+- name: Bronze Medal, Kaggle Competition
+  date: 
+
+experience_title: Service & Talks
+experience:
+- name: IEEE SMC Student Branch Chapter, Muroran Institute of Technology
+  position: Chair
+- name: IEEE SMC Japan Workshop 2026
+  position: Invited Talk
+  date: Jan 2026
+- name: GlobalNet Workshop 2025
+  position: Poster Presentation
+  date: Mar 2025
+- name: THE World Academic Summit 2026, Cape Town
+  position: Participant (JST SPRING)
+  date: 2026
+
+hobbies:
+- "📚 Reading novels"
