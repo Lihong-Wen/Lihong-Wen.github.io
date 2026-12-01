@@ -9,7 +9,7 @@ positions:
 
 email: "wenlihong990226@gmail.com"
 # cv_link: /assets/files/cv.pdf
-# gscholar: your_google_scholar_id
+gscholar: HDhaY7gAAAAJ
 # github: your_github_id
 # orcid: 0000-0000-0000-0000
 
@@ -31,6 +31,8 @@ short_bio: >-
     calibrating record-level coherence in multimodal synthetic electronic health records (EHRs), and
     generating auditable clinical trial digital twins that combine neural patient simulation with
     executable protocol rules.
+    Prior to this, I worked on time series forecasting, including nonstationary time series
+    prediction and mortality rate forecasting.
   </p>
   <p>
     <strong>I expect to complete my Ph.D. in October 2027 and am looking for postdoctoral positions.</strong>
