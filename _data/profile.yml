@@ -61,22 +61,25 @@ awards:
 - name: Bronze Medal, Kaggle Competition
   date: 
 
-experience_title: Service & Talks
+experience_title: Service
 experience:
 - name: IEEE SMC Student Branch Chapter, Muroran Institute of Technology
   position: Chair
+
+# Shown in the full-width "Talks & Events" card, newest first
+talks:
+- name: THE World Academic Summit 2026, Cape Town, South Africa
+  position: Participant (JST SPRING)
+  date: Sep 2026
 - name: IEEE SMC Japan Workshop 2026
   position: Invited Talk
   date: Jan 2026
-- name: GlobalNet Workshop 2025
-  position: Poster Presentation
-  date: Mar 2025
-- name: THE World Academic Summit 2026, Cape Town
-  position: Participant (JST SPRING)
-  date: Sep 2026
 - name: THE World Academic Summit 2025, KAUST, Saudi Arabia
   position: Participant (JST SPRING)
   date: Oct 2025
+- name: GlobalNet Workshop 2025
+  position: Poster Presentation
+  date: Mar 2025
 - name: THE Digital Universities Europe 2025, Wrocław, Poland
   position: Participant
   date: Mar 2025

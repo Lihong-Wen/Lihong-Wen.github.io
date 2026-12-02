@@ -1,0 +1,18 @@
+<div class="my-3 bg-white shadow-sm rounded-xl">
+    <h6 class="p-3 mb-0 border-bottom border-gray"><i class="fas fa-microphone"></i> Talks &amp; Events</h6>
+    <div class="px-3 py-2">
+        <div class="row">
+            {% for item in site.data.profile.talks %}
+            <div class="col-md-6 my-1">
+                <div class="d-flex">
+                    <div>
+                        <div>{{ item.name }}</div>
+                        <div class="small text-muted">{{ item.position }}</div>
+                    </div>
+                    <div class="ml-auto pl-3 small text-muted no-break"><em>{{ item.date }}</em></div>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</div>
