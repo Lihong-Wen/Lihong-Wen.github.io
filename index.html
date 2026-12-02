@@ -40,6 +40,10 @@ navbar_title: Home
         {% include widgets/awards_card.html %}
         {% endif %}
 
+        {% if site.data.profile.languages %}
+        {% include widgets/languages_card.html %}
+        {% endif %}
+
         {% if site.data.profile.hobbies %}
         {% include widgets/hobbies_card.html %}
         {% endif %}
